@@ -1,0 +1,34 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0}body{width:1200px;height:627px;background:radial-gradient(circle at 50% 45%,#12315e 0%,#071326 75%);font-family:Helvetica,Arial,sans-serif;overflow:hidden}
+svg{display:block}text{font-family:Helvetica,Arial,sans-serif;font-weight:700}
+</style></head><body>
+<svg width="1200" height="627" viewBox="0 0 1200 627" id="s">
+<text x="600" y="78" text-anchor="middle" fill="#fff" font-size="46">How your mobile talks to the tower</text>
+<text x="600" y="122" text-anchor="middle" fill="#38d6ff" font-size="28">Voice • Video • Data → EM waves → Electric signals</text>
+<line x1="150" y1="500" x2="1050" y2="500" stroke="#38d6ff" stroke-opacity=".4" stroke-width="3"/>
+<!-- person -->
+<g stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none">
+<circle cx="230" cy="352" r="20" fill="#fff"/><line x1="230" y1="374" x2="230" y2="445"/><line x1="230" y1="445" x2="208" y2="500"/><line x1="230" y1="445" x2="254" y2="500"/><line x1="230" y1="392" x2="262" y2="372"/><line x1="230" y1="392" x2="206" y2="425"/></g>
+<rect x="258" y="346" width="16" height="30" rx="3" fill="#ffd24a" transform="rotate(20 266 361)"/>
+<text x="250" y="300" text-anchor="middle" fill="#ffd24a" font-size="28">Voice • Video • Data</text>
+<!-- tower -->
+<g stroke="#38d6ff" stroke-width="4" fill="none"><path d="M830 190 L770 500 M830 190 L890 500 M788 400 H872 M800 330 H860 M812 262 H848 M788 400 L860 330 L812 262 M872 400 L800 330 L848 262"/></g>
+<!-- antenna -->
+<rect x="796" y="150" width="20" height="80" rx="4" fill="#ffd24a"/>
+<!-- RRU -->
+<rect x="852" y="206" width="46" height="58" rx="6" fill="#38d6ff"/>
+<!-- jumper -->
+<path d="M806 230 C806 275 880 215 875 264" stroke="#fff" stroke-width="5" fill="none" stroke-dasharray="2 0"/>
+<!-- labels -->
+<text x="700" y="160" text-anchor="end" fill="#ffd24a" font-size="30">Antenna</text><line x1="708" y1="152" x2="794" y2="180" stroke="#ffd24a" stroke-width="3"/>
+<text x="920" y="244" fill="#38d6ff" font-size="30">RRU</text>
+<text x="900" y="304" fill="#fff" font-size="30">Jumpers</text><line x1="896" y1="290" x2="868" y2="258" stroke="#fff" stroke-width="3" opacity="1"/>
+<text x="600" y="590" text-anchor="middle" fill="#ffd24a" font-size="28">Part 1 • More next time • Riyadh</text>
+<g id="w" fill="none" stroke="#38d6ff" stroke-width="5" stroke-linecap="round"></g>
+</svg>
+<script>
+let d="M285 366";const x0=285,y0=366,x1=792,y1=200,n=120;
+for(let i=0;i<=n;i++){const t=i/n,x=x0+(x1-x0)*t,y=y0+(y1-y0)*t+Math.sin(t*Math.PI*16)*18*Math.min(1,t*4);d+=" L"+x+" "+y}
+document.getElementById('w').innerHTML='<path d="'+d+'"/>';
+const m=document.createElementNS('http://www.w3.org/2000/svg','text');m.setAttribute('x',470);m.setAttribute('y',250);m.setAttribute('fill','#38d6ff');m.setAttribute('font-size',30);m.setAttribute('transform','rotate(-23 470 250)');m.textContent='EM waves';document.getElementById('s').appendChild(m);
+</script></body></html>
